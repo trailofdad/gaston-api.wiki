@@ -5,10 +5,11 @@
   * Endpoint for all climbs
   * Endpoint for each of the areas/subareas
 * Integrate ACF
-
-* Tag Support
+* Tag support
 
 ### V2
 
 * Add remote authentication
-* Comment Support
+* Comment support
+* Grade consensus
+* Associated links
