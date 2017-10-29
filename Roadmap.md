@@ -1,4 +1,5 @@
-### V1
+## V1
+---
 
 * Flesh out climb post data model
 * Define initial endpoints
@@ -7,7 +8,9 @@
 * Integrate ACF
 * Tag support
 
-### V2
+
+## V2
+---
 
 * Add remote authentication
 * Comment support
