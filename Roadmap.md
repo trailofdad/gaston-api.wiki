@@ -1,5 +1,4 @@
 ## V1
----
 
 * Flesh out climb post data model
 * Define initial endpoints
@@ -10,7 +9,6 @@
 
 
 ## V2
----
 
 * Add remote authentication
 * Comment support
